@@ -77,49 +77,56 @@ export const ENGLISH_PHASES = {
         focus: 'Reading Artikel & Phrasal Verbs',
         tasks: [
           { id: 'eng-i-sen-1', text: 'Baca 1 artikel teknologi/kampus & rangkum 3 poin', meta: '25 menit' },
-          { id: 'eng-i-sen-2', text: 'Pelajari 5 phrasal verbs & buat contoh kalimatnya', meta: '20 menit' }
+          { id: 'eng-i-sen-2', text: 'Pelajari 5 phrasal verbs & buat contoh kalimatnya', meta: '20 menit' },
+          { id: 'eng-i-sen-spk', text: 'Speaking: Jelaskan 3 poin artikel tadi dengan kalimatmu sendiri', meta: '10 menit' }
         ]
       },
       selasa: {
         focus: 'Listening Tanpa Subtitle',
         tasks: [
           { id: 'eng-i-sel-1', text: 'Dengar podcast/TED Talk 15 menit tanpa subtitle', meta: '20 menit' },
-          { id: 'eng-i-sel-2', text: 'Shadowing 10 menit mengikuti intonasi pembicara', meta: '15 menit' }
+          { id: 'eng-i-sel-2', text: 'Shadowing 10 menit mengikuti intonasi pembicara', meta: '15 menit' },
+          { id: 'eng-i-sel-spk', text: 'Speaking: Beri opini setuju/tidak setuju tentang topik podcast (2 menit)', meta: '10 menit' }
         ]
       },
       rabu: {
         focus: 'Paragraph & Linking Words',
         tasks: [
           { id: 'eng-i-rab-1', text: 'Tulis opini 150 kata pakai however, although, therefore', meta: '30 menit' },
-          { id: 'eng-i-rab-2', text: 'Perbaiki struktur kalimat pasif & conditional', meta: '15 menit' }
+          { id: 'eng-i-rab-2', text: 'Perbaiki struktur kalimat pasif & conditional', meta: '15 menit' },
+          { id: 'eng-i-rab-spk', text: 'Speaking: Presentasikan esaimu secara lisan tanpa melihat teks', meta: '10 menit' }
         ]
       },
       kamis: {
         focus: 'Speaking Terstruktur',
         tasks: [
           { id: 'eng-i-kam-1', text: 'Jawab 2 pertanyaan umum (alasan + contoh) 3 menit', meta: '20 menit' },
-          { id: 'eng-i-kam-2', text: 'Evaluasi rekaman: kurangi jeda "eee/uhh"', meta: '15 menit' }
+          { id: 'eng-i-kam-2', text: 'Evaluasi rekaman: kurangi jeda "eee/uhh"', meta: '15 menit' },
+          { id: 'eng-i-kam-spk', text: 'Speaking: Ulangi jawaban terbaikmu dengan tempo lebih natural', meta: '10 menit' }
         ]
       },
       jumat: {
         focus: 'Grammar B2 (Relative & Modals)',
         tasks: [
           { id: 'eng-i-jum-1', text: 'Latihan 15 soal grammar B1–B2', meta: '25 menit' },
-          { id: 'eng-i-jum-2', text: 'Baca dokumentasi teknis berbahasa Inggris', meta: '20 menit' }
+          { id: 'eng-i-jum-2', text: 'Baca dokumentasi teknis berbahasa Inggris', meta: '20 menit' },
+          { id: 'eng-i-jum-spk', text: 'Speaking: Jelaskan 1 konsep teknis yang kamu baca secara sederhana', meta: '10 menit' }
         ]
       },
       sabtu: {
         focus: 'Simulasi Mini Test',
         tasks: [
           { id: 'eng-i-sab-1', text: 'Kerjakan 1 paket Reading + Listening singkat', meta: '40 menit' },
-          { id: 'eng-i-sab-2', text: 'Catat kesalahan yang paling sering muncul', meta: '15 menit' }
+          { id: 'eng-i-sab-2', text: 'Catat kesalahan yang paling sering muncul', meta: '15 menit' },
+          { id: 'eng-i-sab-spk', text: 'Speaking: Jawab 2 pertanyaan simulasi wawancara kerja/beasiswa', meta: '10 menit' }
         ]
       },
       minggu: {
         focus: 'Immersion',
         tasks: [
           { id: 'eng-i-min-1', text: 'Tonton film/dokumenter dengan subtitle Inggris', meta: '40 menit' },
-          { id: 'eng-i-min-2', text: 'Review catatan kosakata mingguan', meta: '15 menit' }
+          { id: 'eng-i-min-2', text: 'Review catatan kosakata mingguan', meta: '15 menit' },
+          { id: 'eng-i-min-spk', text: 'Speaking: Ceritakan ulang alur film/dokumenter selama 3 menit', meta: '10 menit' }
         ]
       }
     }
@@ -131,49 +138,56 @@ export const ENGLISH_PHASES = {
         focus: 'Teks Akademik Kompleks',
         tasks: [
           { id: 'eng-a-sen-1', text: 'Baca 1 esai The Economist / jurnal & catat 5 frasa C2', meta: '30 menit' },
-          { id: 'eng-a-sen-2', text: 'Latihan 15 soal Reading C1/C2', meta: '25 menit' }
+          { id: 'eng-a-sen-2', text: 'Latihan 15 soal Reading C1/C2', meta: '25 menit' },
+          { id: 'eng-a-sen-spk', text: 'Speaking: Ringkas argumen utama esai pakai 3 frasa C2 baru', meta: '10 menit' }
         ]
       },
       selasa: {
         focus: 'Native Speed & Nuance',
         tasks: [
           { id: 'eng-a-sel-1', text: 'Dengar debat/kuliah universitas tanpa subtitle', meta: '25 menit' },
-          { id: 'eng-a-sel-2', text: 'Shadowing 15 menit dengan penekanan stres kata', meta: '15 menit' }
+          { id: 'eng-a-sel-2', text: 'Shadowing 15 menit dengan penekanan stres kata', meta: '15 menit' },
+          { id: 'eng-a-sel-spk', text: 'Speaking: Beri sanggahan logis terhadap salah satu argumen debat', meta: '10 menit' }
         ]
       },
       rabu: {
         focus: 'Academic Writing C2',
         tasks: [
           { id: 'eng-a-rab-1', text: 'Tulis esai 250 kata pakai inversion & complex clauses', meta: '35 menit' },
-          { id: 'eng-a-rab-2', text: 'Polish diksi agar ringkas dan presisi', meta: '15 menit' }
+          { id: 'eng-a-rab-2', text: 'Polish diksi agar ringkas dan presisi', meta: '15 menit' },
+          { id: 'eng-a-rab-spk', text: 'Speaking: Sampaikan kesimpulan esaimu dalam gaya presentasi formal', meta: '10 menit' }
         ]
       },
       kamis: {
         focus: 'Argumen Spontan',
         tasks: [
           { id: 'eng-a-kam-1', text: 'Rekam monolog 5 menit tentang isu global/teknologi', meta: '20 menit' },
-          { id: 'eng-a-kam-2', text: 'Audit pronunciation & kohesi argumen', meta: '20 menit' }
+          { id: 'eng-a-kam-2', text: 'Audit pronunciation & kohesi argumen', meta: '20 menit' },
+          { id: 'eng-a-kam-spk', text: 'Speaking: Latih improvisasi 2 menit untuk topik acak tanpa persiapan', meta: '10 menit' }
         ]
       },
       jumat: {
         focus: 'Collocation & Idiom C2',
         tasks: [
           { id: 'eng-a-jum-1', text: 'Pelajari 10 collocation tingkat lanjut dalam konteks', meta: '25 menit' },
-          { id: 'eng-a-jum-2', text: 'Baca paper riset penuh berbahasa Inggris', meta: '30 menit' }
+          { id: 'eng-a-jum-2', text: 'Baca paper riset penuh berbahasa Inggris', meta: '30 menit' },
+          { id: 'eng-a-jum-spk', text: 'Speaking: Jelaskan temuan paper riset dengan bahasa profesional', meta: '10 menit' }
         ]
       },
       sabtu: {
         focus: 'Full Section Simulation',
         tasks: [
           { id: 'eng-a-sab-1', text: 'Simulasi 1 section IELTS/TOEFL full dengan timer ketat', meta: '45 menit' },
-          { id: 'eng-a-sab-2', text: 'Analisis pola error untuk perbaikan', meta: '15 menit' }
+          { id: 'eng-a-sab-2', text: 'Analisis pola error untuk perbaikan', meta: '15 menit' },
+          { id: 'eng-a-sab-spk', text: 'Speaking: Simulasi full IELTS Speaking Part 2 & 3', meta: '15 menit' }
         ]
       },
       minggu: {
         focus: 'Konsolidasi C2',
         tasks: [
           { id: 'eng-a-min-1', text: 'Tonton dokumenter panjang tanpa subtitle', meta: '40 menit' },
-          { id: 'eng-a-min-2', text: 'Review seluruh catatan frasa C2 minggu ini', meta: '20 menit' }
+          { id: 'eng-a-min-2', text: 'Review seluruh catatan frasa C2 minggu ini', meta: '20 menit' },
+          { id: 'eng-a-min-spk', text: 'Speaking: Evaluasi diri & target komunikasi global minggu depan', meta: '10 menit' }
         ]
       }
     }
@@ -268,7 +282,7 @@ export const DEFAULT_CERTS = [
 export const CLOUD_PROJECTS = [
   {
     id: 'prj-1',
-    month: 'Bulan 1 • Basic',
+    month: 'Bulan 1 | Basic',
     level: 'Basic',
     title: 'Linux Server Health Monitor + Alert Script',
     desc: 'Buat Bash/Python script untuk memantau CPU, RAM, dan Disk di Ubuntu, lalu simpan log otomatis.',
@@ -276,7 +290,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-2',
-    month: 'Bulan 1 • Basic',
+    month: 'Bulan 1 | Basic',
     level: 'Basic',
     title: 'Nginx Reverse Proxy + SSL Lokal untuk Web App',
     desc: 'Setup Nginx sebagai reverse proxy di depan aplikasi web sederhana dengan firewall (ufw) aktif.',
@@ -284,7 +298,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-3',
-    month: 'Bulan 1 • Basic',
+    month: 'Bulan 1 | Basic',
     level: 'Basic',
     title: 'Dockerize Aplikasi Web + Database (Compose)',
     desc: 'Buat Dockerfile multi-stage yang ringan dan hubungkan app + PostgreSQL/MySQL via Docker Compose.',
@@ -292,7 +306,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-4',
-    month: 'Bulan 2 • Intermediate',
+    month: 'Bulan 2 | Intermediate',
     level: 'Intermediate',
     title: 'CI/CD Pipeline Otomatis dengan GitHub Actions',
     desc: 'Setiap push ke main otomatis menjalankan test, build Docker image, dan push ke registry.',
@@ -300,7 +314,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-5',
-    month: 'Bulan 2 • Intermediate',
+    month: 'Bulan 2 | Intermediate',
     level: 'Intermediate',
     title: 'Infrastructure as Code dengan Terraform (VPC + VM)',
     desc: 'Provision jaringan VPC, subnet, security group, dan 1 server di AWS/GCP menggunakan Terraform.',
@@ -308,7 +322,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-6',
-    month: 'Bulan 2 • Intermediate',
+    month: 'Bulan 2 | Intermediate',
     level: 'Intermediate',
     title: 'Automated Server Setup dengan Ansible',
     desc: 'Buat Ansible playbook untuk menginstal Docker, Nginx, dan hardening SSH secara otomatis.',
@@ -316,7 +330,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-7',
-    month: 'Bulan 3 • Advance',
+    month: 'Bulan 3 | Advance',
     level: 'Advance',
     title: 'Deploy Aplikasi di Kubernetes + Ingress',
     desc: 'Jalankan aplikasi multi-replica di k3s/minikube/EKS lengkap dengan ConfigMap, Secret, dan Ingress.',
@@ -324,7 +338,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-8',
-    month: 'Bulan 3 • Advance',
+    month: 'Bulan 3 | Advance',
     level: 'Advance',
     title: 'Observability Stack: Prometheus, Grafana & Loki',
     desc: 'Pasang monitoring metrik & agregasi log untuk cluster Kubernetes dengan 1 dashboard alert.',
@@ -332,7 +346,7 @@ export const CLOUD_PROJECTS = [
   },
   {
     id: 'prj-9',
-    month: 'Bulan 3 • Advance',
+    month: 'Bulan 3 | Advance',
     level: 'Advance',
     title: 'GitOps Deployment dengan ArgoCD',
     desc: 'Hubungkan repo manifest Kubernetes ke ArgoCD agar setiap perubahan di Git otomatis ter-deploy.',
@@ -350,7 +364,7 @@ export const DEFAULT_SCHEDULE_BLOCKS = [
 export const TWELVE_MONTH_PLAN = [
   {
     month: 1,
-    title: 'Bulan 1 • Fondasi Dasar',
+    title: 'Bulan 1 | Fondasi Dasar',
     steps: [
       'Inggris (A1–A2): Kuasai Simple Present & 150 kata kerja harian',
       'PENS: Rapikan sistem catatan kuliah & jaga IPK > 3.75',
@@ -360,7 +374,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 2,
-    title: 'Bulan 2 • Konsistensi Awal',
+    title: 'Bulan 2 | Konsistensi Awal',
     steps: [
       'Inggris (A2): Latih listening lambat + ucapkan 10 kalimat/hari',
       'PENS: Cicil laporan praktikum H-3 sebelum tenggat',
@@ -370,7 +384,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 3,
-    title: 'Bulan 3 • Transisi Menengah',
+    title: 'Bulan 3 | Transisi Menengah',
     steps: [
       'Inggris (B1): Baca artikel teknologi & pelajari 5 phrasal verbs/hari',
       'PENS: Pilih 1 proyek kuliah terbaik untuk dipoles ke portofolio',
@@ -380,7 +394,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 4,
-    title: 'Bulan 4 • Otomasi & CI/CD',
+    title: 'Bulan 4 | Otomasi & CI/CD',
     steps: [
       'Inggris (B1+): Rekam speaking terstruktur 3 menit tanpa jeda',
       'PENS: Riset syarat IPK, bahasa & timeline Double Degree PENS',
@@ -390,7 +404,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 5,
-    title: 'Bulan 5 • Infrastructure as Code',
+    title: 'Bulan 5 | Infrastructure as Code',
     steps: [
       'Inggris (B2): Tulis esai opini 150 kata pakai linking words',
       'PENS: Tulis draft awal Motivation Letter & Study Plan',
@@ -400,7 +414,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 6,
-    title: 'Bulan 6 • Evaluasi Tengah Tahun',
+    title: 'Bulan 6 | Evaluasi Tengah Tahun',
     steps: [
       'Inggris (B2): Simulasi mini test Reading & Listening dengan timer',
       'PENS: Audit IPK semester & hubungi 2 dosen untuk rekomendasi',
@@ -410,7 +424,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 7,
-    title: 'Bulan 7 • Masuk Level Lanjut',
+    title: 'Bulan 7 | Masuk Level Lanjut',
     steps: [
       'Inggris (C1): Baca esai The Economist & catat frasa akademik',
       'PENS: Finalisasi CV akademik berbahasa Inggris',
@@ -420,7 +434,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 8,
-    title: 'Bulan 8 • Observability & Skala',
+    title: 'Bulan 8 | Observability & Skala',
     steps: [
       'Inggris (C1): Dengarkan debat/kuliah universitas tanpa subtitle',
       'PENS: Latihan wawancara Double Degree PENS (mock interview)',
@@ -430,7 +444,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 9,
-    title: 'Bulan 9 • GitOps & Arsitektur',
+    title: 'Bulan 9 | GitOps & Arsitektur',
     steps: [
       'Inggris (C1+): Tulis esai akademik 250 kata pakai complex clauses',
       'PENS: Lengkapi dan verifikasi seluruh berkas pendaftaran',
@@ -440,7 +454,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 10,
-    title: 'Bulan 10 • Simulasi Sertifikasi',
+    title: 'Bulan 10 | Simulasi Sertifikasi',
     steps: [
       'Inggris (C2 Prep): Full section IELTS/TOEFL dengan timer ketat',
       'PENS: Submit berkas & ikuti tahapan seleksi Double Degree',
@@ -450,7 +464,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 11,
-    title: 'Bulan 11 • Polishing Portofolio',
+    title: 'Bulan 11 | Polishing Portofolio',
     steps: [
       'Inggris (C2 Prep): Monolog spontan 5 menit & audit pronunciation',
       'PENS: Pertahankan IPK stabil di semester berjalan',
@@ -460,7 +474,7 @@ export const TWELVE_MONTH_PLAN = [
   },
   {
     month: 12,
-    title: 'Bulan 12 • Evaluasi 365 Hari',
+    title: 'Bulan 12 | Evaluasi 365 Hari',
     steps: [
       'Inggris: Ambil tes resmi / evaluasi akhir menuju C2',
       'PENS: Review pencapaian akademik & target studi lanjut',
@@ -471,24 +485,24 @@ export const TWELVE_MONTH_PLAN = [
 ];
 
 export const MUST_MASTER_TOOLS = [
-  { id: 'tl-1', cat: 'Cloud • OS & Scripting', name: 'Linux (Ubuntu/Debian) & Bash', why: 'Fondasi seluruh server cloud dan container di industri.' },
-  { id: 'tl-2', cat: 'Cloud • OS & Scripting', name: 'Git & GitHub / GitLab', why: 'Standar kolaborasi kode, pull request, dan GitOps.' },
-  { id: 'tl-3', cat: 'Cloud • OS & Scripting', name: 'Python atau Go', why: 'Otomasi infrastruktur, CLI tools, dan scripting modern.' },
-  { id: 'tl-4', cat: 'Cloud • Containers', name: 'Docker & Docker Compose', why: 'Standar pengemasan aplikasi yang konsisten di semua environment.' },
-  { id: 'tl-5', cat: 'Cloud • Containers', name: 'Kubernetes (kubectl, Helm, Ingress)', why: 'Orkestrasi container skala produksi di perusahaan global.' },
-  { id: 'tl-6', cat: 'Cloud • Provider & IaC', name: 'AWS / Google Cloud / Azure', why: 'Penyedia layanan cloud utama yang paling banyak dicari.' },
-  { id: 'tl-7', cat: 'Cloud • Provider & IaC', name: 'Terraform / OpenTofu', why: 'Infrastructure as Code (IaC) lintas cloud provider.' },
-  { id: 'tl-8', cat: 'Cloud • Provider & IaC', name: 'Ansible (Configuration Management)', why: 'Otomasi setup dan konfigurasi server secara konsisten.' },
-  { id: 'tl-9', cat: 'Cloud • CI/CD & GitOps', name: 'GitHub Actions / GitLab CI', why: 'Otomasi build, test, dan deployment langsung dari repo.' },
-  { id: 'tl-10', cat: 'Cloud • CI/CD & GitOps', name: 'ArgoCD / FluxCD', why: 'Standar GitOps modern untuk sinkronisasi Kubernetes.' },
-  { id: 'tl-11', cat: 'Cloud • Observability', name: 'Prometheus, Grafana & OpenTelemetry', why: 'Monitoring metrik, alerting, dan tracing sistem masa depan.' },
-  { id: 'tl-12', cat: 'Cloud • Observability', name: 'Loki / Elastic Stack (Logs)', why: 'Agregasi dan pencarian log produksi untuk troubleshooting cepat.' },
-  { id: 'tl-13', cat: 'Cloud • Security', name: 'HashiCorp Vault / SOPS', why: 'Manajemen secret dan keamanan credential di produksi.' },
-  { id: 'tl-14', cat: 'Cloud • Networking', name: 'Nginx / Caddy, DNS & Cloudflare', why: 'Reverse proxy, load balancing, SSL/TLS, dan firewall.' },
-  { id: 'tl-15', cat: 'English • Fondasi', name: 'Grammar & Complex Clauses (A1–C2)', why: 'Struktur kalimat akurat untuk komunikasi formal & akademik.' },
-  { id: 'tl-16', cat: 'English • Input', name: 'Reading Dokumentasi & Jurnal (C1–C2)', why: 'Membaca paper, RFC, dan dokumentasi teknis tanpa terjemahan.' },
-  { id: 'tl-17', cat: 'English • Input', name: 'Listening Native Speed Tanpa Subtitle', why: 'Memahami diskusi tim global, meeting, dan kuliah internasional.' },
-  { id: 'tl-18', cat: 'English • Output', name: 'Speaking, Shadowing & Pronunciation', why: 'Menyampaikan argumen teknis dan wawancara kerja dengan percaya diri.' },
-  { id: 'tl-19', cat: 'English • Output', name: 'Professional & Academic Writing', why: 'Menulis esai, laporan insiden (post-mortem), dan email profesional.' },
-  { id: 'tl-20', cat: 'English • Kredensial', name: 'Simulasi & Tes Resmi (IELTS / TOEFL)', why: 'Bukti terukur kemampuan bahasa Inggris untuk kerja/studi di luar negeri.' }
+  { id: 'tl-1', cat: 'Cloud | OS & Scripting', name: 'Linux (Ubuntu/Debian) & Bash', why: 'Fondasi seluruh server cloud dan container di industri.' },
+  { id: 'tl-2', cat: 'Cloud | OS & Scripting', name: 'Git & GitHub / GitLab', why: 'Standar kolaborasi kode, pull request, dan GitOps.' },
+  { id: 'tl-3', cat: 'Cloud | OS & Scripting', name: 'Python atau Go', why: 'Otomasi infrastruktur, CLI tools, dan scripting modern.' },
+  { id: 'tl-4', cat: 'Cloud | Containers', name: 'Docker & Docker Compose', why: 'Standar pengemasan aplikasi yang konsisten di semua environment.' },
+  { id: 'tl-5', cat: 'Cloud | Containers', name: 'Kubernetes (kubectl, Helm, Ingress)', why: 'Orkestrasi container skala produksi di perusahaan global.' },
+  { id: 'tl-6', cat: 'Cloud | Provider & IaC', name: 'AWS / Google Cloud / Azure', why: 'Penyedia layanan cloud utama yang paling banyak dicari.' },
+  { id: 'tl-7', cat: 'Cloud | Provider & IaC', name: 'Terraform / OpenTofu', why: 'Infrastructure as Code (IaC) lintas cloud provider.' },
+  { id: 'tl-8', cat: 'Cloud | Provider & IaC', name: 'Ansible (Configuration Management)', why: 'Otomasi setup dan konfigurasi server secara konsisten.' },
+  { id: 'tl-9', cat: 'Cloud | CI/CD & GitOps', name: 'GitHub Actions / GitLab CI', why: 'Otomasi build, test, dan deployment langsung dari repo.' },
+  { id: 'tl-10', cat: 'Cloud | CI/CD & GitOps', name: 'ArgoCD / FluxCD', why: 'Standar GitOps modern untuk sinkronisasi Kubernetes.' },
+  { id: 'tl-11', cat: 'Cloud | Observability', name: 'Prometheus, Grafana & OpenTelemetry', why: 'Monitoring metrik, alerting, dan tracing sistem masa depan.' },
+  { id: 'tl-12', cat: 'Cloud | Observability', name: 'Loki / Elastic Stack (Logs)', why: 'Agregasi dan pencarian log produksi untuk troubleshooting cepat.' },
+  { id: 'tl-13', cat: 'Cloud | Security', name: 'HashiCorp Vault / SOPS', why: 'Manajemen secret dan keamanan credential di produksi.' },
+  { id: 'tl-14', cat: 'Cloud | Networking', name: 'Nginx / Caddy, DNS & Cloudflare', why: 'Reverse proxy, load balancing, SSL/TLS, dan firewall.' },
+  { id: 'tl-15', cat: 'English | Fondasi', name: 'Grammar & Complex Clauses (A1–C2)', why: 'Struktur kalimat akurat untuk komunikasi formal & akademik.' },
+  { id: 'tl-16', cat: 'English | Input', name: 'Reading Dokumentasi & Jurnal (C1–C2)', why: 'Membaca paper, RFC, dan dokumentasi teknis tanpa terjemahan.' },
+  { id: 'tl-17', cat: 'English | Input', name: 'Listening Native Speed Tanpa Subtitle', why: 'Memahami diskusi tim global, meeting, dan kuliah internasional.' },
+  { id: 'tl-18', cat: 'English | Output', name: 'Speaking, Shadowing & Pronunciation', why: 'Menyampaikan argumen teknis dan wawancara kerja dengan percaya diri.' },
+  { id: 'tl-19', cat: 'English | Output', name: 'Professional & Academic Writing', why: 'Menulis esai, laporan insiden (post-mortem), dan email profesional.' },
+  { id: 'tl-20', cat: 'English | Kredensial', name: 'Simulasi & Tes Resmi (IELTS / TOEFL)', why: 'Bukti terukur kemampuan bahasa Inggris untuk kerja/studi di luar negeri.' }
 ];

@@ -413,7 +413,7 @@ export default function App() {
           <>
             <section className="hero">
               <div className="hero-copy">
-                <p className="eyebrow">ROADMAP HARIAN • SENIN–MINGGU</p>
+                <p className="eyebrow">ROADMAP HARIAN | SENIN–MINGGU</p>
                 <h1 className="hero-title">Mulai dari dasar, naik bertahap, kerjakan setiap hari.</h1>
                 <p className="hero-sub">
                   Pilih hari dan sesuaikan fase materi di setiap pilar agar PR harian selalu pas dengan levelmu.
@@ -444,8 +444,13 @@ export default function App() {
             </section>
 
             <div className="schedule-row" style={{ justifyContent: 'space-between', gap: 12 }}>
-              <div className="schedule-title">
-                {TWELVE_MONTH_PLAN[activeMonth - 1]?.title}
+              <div>
+                <div className="schedule-title">
+                  {TWELVE_MONTH_PLAN[activeMonth - 1]?.title}
+                </div>
+                <div className="schedule-note">
+                  Target Bulan Ini: {TWELVE_MONTH_PLAN[activeMonth - 1]?.steps[3] || TWELVE_MONTH_PLAN[activeMonth - 1]?.steps[2]}
+                </div>
               </div>
               <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
                 <div className="nav-segmented" aria-label="Kontrol Minggu">
@@ -585,7 +590,7 @@ export default function App() {
           <>
             <section className="hero">
               <div className="hero-copy">
-                <p className="eyebrow">PR PROYEK BULANAN • CLOUD OPERATIONS</p>
+                <p className="eyebrow">PR PROYEK BULANAN | CLOUD OPERATIONS</p>
                 <h1 className="hero-title">Bangun 3–4 proyek nyata per bulan dari Basic hingga Advance.</h1>
                 <p className="hero-sub">
                   Setiap proyek menghasilkan deliverable konkret untuk GitHub dan CV-mu.
@@ -650,7 +655,7 @@ export default function App() {
           <>
             <section className="hero">
               <div className="hero-copy">
-                <p className="eyebrow">KOMITMEN 365 HARI • 12 BULAN PERTAMA</p>
+                <p className="eyebrow">KOMITMEN 365 HARI | 12 BULAN PERTAMA</p>
                 <h1 className="hero-title">Peta Perjalanan 1 Tahun (Bulan 1–12)</h1>
                 <p className="hero-sub">
                   Setiap bulan punya target berbeda. Selesaikan 12 bulan pertama ini, lalu evaluasi sebelum menambah durasi.
@@ -740,7 +745,7 @@ export default function App() {
               {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Cloud')).map((t) => (
                 <article key={t.id} className="cert-card">
                   <div className="cert-top">
-                    <span className="cert-cat">{t.cat.replace('Cloud • ', '')}</span>
+                    <span className="cert-cat">{t.cat.replace('Cloud | ', '')}</span>
                     <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
                   </div>
                   <h3 className="cert-title">{t.name}</h3>
@@ -764,7 +769,7 @@ export default function App() {
               {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('English')).map((t) => (
                 <article key={t.id} className="cert-card">
                   <div className="cert-top">
-                    <span className="cert-cat">{t.cat.replace('English • ', '')}</span>
+                    <span className="cert-cat">{t.cat.replace('English | ', '')}</span>
                     <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
                   </div>
                   <h3 className="cert-title">{t.name}</h3>
@@ -862,7 +867,7 @@ export default function App() {
           <>
             <section className="hero">
               <div className="hero-copy">
-                <p className="eyebrow">GAMBARAN MASA DEPAN • BUKTI KONSISTENSI</p>
+                <p className="eyebrow">GAMBARAN MASA DEPAN | BUKTI KONSISTENSI</p>
                 <h1 className="hero-title">Ini yang sedang kamu perjuangkan setiap hari.</h1>
                 <p className="hero-sub">
                   Rasa malas hanya bertahan beberapa jam, tapi penyesalan karena tidak mencoba bertahan bertahun-tahun. Kerjakan PR hari ini demi berdiri di tempat-tempat ini dan membahagiakan kedua orang tuamu.
@@ -878,7 +883,7 @@ export default function App() {
                   style={{ width: '100%', height: 190, objectFit: 'cover', display: 'block' }}
                 />
                 <div style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 8 }}>
-                  <span className="cert-cat">TAIWAN • MILESTONE</span>
+                  <span className="cert-cat">TAIWAN | MILESTONE</span>
                   <h2 className="cert-title">Berdiri di Panggung Wisuda &amp; Riset Global</h2>
                   <p className="proj-desc">
                     Hari di mana seluruh malam yang kamu habiskan belajar Inggris dan Cloud terbayar lunas di depan orang tuamu.
@@ -895,7 +900,7 @@ export default function App() {
                   />
                 </div>
                 <div style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 8 }}>
-                  <span className="cert-cat">CLOUD OPERATIONS • KREDENSIAL</span>
+                  <span className="cert-cat">CLOUD OPERATIONS | KREDENSIAL</span>
                   <h2 className="cert-title">AWS Certified CloudOps Engineer</h2>
                   <p className="proj-desc">
                     Bukti nyata keahlian infrastruktur, otomasi, dan reliabilitas sistem berstandar industri global.
@@ -910,7 +915,7 @@ export default function App() {
                   style={{ width: '100%', height: 190, objectFit: 'cover', display: 'block' }}
                 />
                 <div style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 8 }}>
-                  <span className="cert-cat">AUSTRALIA • GLOBAL CAREER</span>
+                  <span className="cert-cat">AUSTRALIA | GLOBAL CAREER</span>
                   <h2 className="cert-title">Hidup Mandiri &amp; Berkarier di Luar Negeri</h2>
                   <p className="proj-desc">
                     Disiplin 60 menit Cloud + 45 menit Inggris setiap hari adalah harga yang sangat murah untuk masa depan ini.
