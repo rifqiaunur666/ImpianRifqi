@@ -788,6 +788,30 @@ export default function App() {
               ))}
             </section>
 
+            <h2 className="cert-form-title">Cyber Security (Keamanan Cloud)</h2>
+            <section className="cert-grid" aria-label="Daftar Tools Cyber Security">
+              {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Security')).map((t) => (
+                <article key={t.id} className="cert-card">
+                  <div className="cert-top">
+                    <span className="cert-cat">{t.cat.replace('Security | ', '').replace('Security • ', '')}</span>
+                    <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
+                  </div>
+                  <h3 className="cert-title">{t.name}</h3>
+                  <p className="proj-desc">{t.why}</p>
+                  <label className="cert-check">
+                    <input
+                      type="checkbox"
+                      checked={Boolean(toolsDone[t.id])}
+                      onChange={() =>
+                        setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
+                      }
+                    />
+                    <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
+                  </label>
+                </article>
+              ))}
+            </section>
+
             <h2 className="cert-form-title">Bahasa Inggris (Checklist Umum A1–C2)</h2>
             <section className="cert-grid" aria-label="Checklist Bahasa Inggris">
               {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('English')).map((t) => (
