@@ -22,6 +22,7 @@ const NOTES_KEY = 'mimpi_react_notes_v1';
 const TOOLS_KEY = 'mimpi_react_tools_v1';
 const ACTIVE_WEEK_KEY = 'mimpi_react_active_week_v1';
 const IBADAH_KEY = 'mimpi_react_ibadah_v1';
+const CERT_GOAL_KEY = 'mimpi_react_cert_goal_v1';
 
 const IBADAH_ITEMS = [
   { id: 'ib-subuh', cat: 'Sholat Wajib', title: 'Sholat Subuh', note: 'Tepat waktu di awal waktu' },
@@ -83,6 +84,7 @@ export default function App() {
   const [monthDone, setMonthDone] = useState(() => loadJSON(YEAR_KEY, {}));
   const [toolsDone, setToolsDone] = useState(() => loadJSON(TOOLS_KEY, {}));
   const [ibadahDone, setIbadahDone] = useState(() => loadJSON(IBADAH_KEY, {}));
+  const [certGoal, setCertGoal] = useState(() => Number(localStorage.getItem(CERT_GOAL_KEY)) || 2);
   const [activeMonth, setActiveMonth] = useState(() => {
     const saved = Number(localStorage.getItem(ACTIVE_MONTH_KEY));
     return saved >= 1 && saved <= 12 ? saved : 1;
@@ -181,6 +183,10 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem(IBADAH_KEY, JSON.stringify(ibadahDone));
   }, [ibadahDone]);
+
+  useEffect(() => {
+    localStorage.setItem(CERT_GOAL_KEY, String(certGoal));
+  }, [certGoal]);
 
   const advanceToNextMonth = () => {
     setMonthDone((prev) => ({ ...prev, [activeMonth]: true }));
@@ -1075,8 +1081,43 @@ export default function App() {
                 <p className="eyebrow">PORTOFOLIO &amp; KREDENSIAL</p>
                 <h1 className="hero-title">Reminder Sertifikasi &amp; Pembentuk CV</h1>
                 <p className="hero-sub">
-                  Terpisah dari rutinitas harian agar fokus belajarmu tetap bersih, namun target CV tetap terukur.
+                  Tetapkan target 1–3 sertifikasi per bulan agar progres CV-mu terus naik dan terukur.
                 </p>
+              </div>
+              <div className="progress-box">
+                <div className="progress-head">
+                  <span>Target Bulan Ini</span>
+                  <span className="progress-pct mono">
+                    {certs.filter((c) => c.done).length}/{certGoal}
+                  </span>
+                </div>
+                <div className="track">
+                  <div
+                    className="fill"
+                    style={{
+                      width: `${Math.min(
+                        100,
+                        Math.round((certs.filter((c) => c.done).length / certGoal) * 100)
+                      )}%`
+                    }}
+                  />
+                </div>
+                <div className="progress-foot" style={{ alignItems: 'center', marginTop: 4 }}>
+                  <span>Pilih target/bulan:</span>
+                  <div style={{ display: 'flex', gap: 4 }}>
+                    {[1, 2, 3].map((n) => (
+                      <button
+                        key={n}
+                        type="button"
+                        className={`filter-btn ${certGoal === n ? 'active' : ''}`}
+                        style={{ padding: '2px 10px', fontSize: 12 }}
+                        onClick={() => setCertGoal(n)}
+                      >
+                        {n}
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
             </section>
 
