@@ -6,6 +6,7 @@ import {
   DEFAULT_CERTS,
   DEFAULT_SCHEDULE_BLOCKS,
   ENGLISH_PHASES,
+  LEARNING_RESOURCES,
   MUST_MASTER_TOOLS,
   PENS_PHASES,
   TWELVE_MONTH_PLAN
@@ -357,6 +358,13 @@ export default function App() {
             </button>
             <button
               type="button"
+              className={`nav-btn ${view === 'resources' ? 'active' : ''}`}
+              onClick={() => setView('resources')}
+            >
+              Sumber Belajar
+            </button>
+            <button
+              type="button"
               className={`nav-btn ${view === 'vision' ? 'active' : ''}`}
               onClick={() => setView('vision')}
             >
@@ -418,6 +426,7 @@ export default function App() {
               { id: 'cert', label: 'Sertifikasi & CV' },
               { id: 'year', label: 'Peta 12 Bulan' },
               { id: 'tools', label: 'Tools Wajib' },
+              { id: 'resources', label: 'Sumber Belajar' },
               { id: 'vision', label: 'Visi Masa Depan' },
               { id: 'ibadah', label: 'Ibadah' },
               { id: 'schedule', label: 'Jadwal & Alasan' }
@@ -913,6 +922,39 @@ export default function App() {
                   </div>
                   <h2 className="cert-title">{n.title}</h2>
                   <p className="proj-desc">{n.body}</p>
+                </article>
+              ))}
+            </section>
+          </>
+        ) : view === 'resources' ? (
+          <>
+            <section className="hero">
+              <div className="hero-copy">
+                <p className="eyebrow">REFERENSI TERKURASI | GRATIS &amp; RESMI</p>
+                <h1 className="hero-title">Sumber Belajar Terpercaya</h1>
+                <p className="hero-sub">
+                  Kumpulan platform terbaik dan relevan dengan industri untuk Bahasa Inggris (Basic–C2), Cloud Operations, dan Cyber Security.
+                </p>
+              </div>
+            </section>
+
+            <section className="cert-grid" aria-label="Daftar Sumber Belajar">
+              {LEARNING_RESOURCES.map((res) => (
+                <article key={res.id} className="cert-card">
+                  <div className="cert-top">
+                    <span className="cert-cat">{res.cat}</span>
+                  </div>
+                  <h2 className="cert-title">{res.title}</h2>
+                  <p className="proj-desc">{res.desc}</p>
+                  <a
+                    href={res.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-ghost"
+                    style={{ textAlign: 'center', textDecoration: 'none', marginTop: 'auto' }}
+                  >
+                    Buka Platform ↗
+                  </a>
                 </article>
               ))}
             </section>

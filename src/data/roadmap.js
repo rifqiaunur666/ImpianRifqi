@@ -510,3 +510,83 @@ export const MUST_MASTER_TOOLS = [
   { id: 'tl-19', cat: 'English | Output', name: 'Professional & Academic Writing', why: 'Menulis esai, laporan insiden (post-mortem), dan email profesional.' },
   { id: 'tl-20', cat: 'English | Kredensial', name: 'Simulasi & Tes Resmi (IELTS / TOEFL)', why: 'Bukti terukur kemampuan bahasa Inggris untuk kerja/studi di luar negeri.' }
 ];
+
+export const LEARNING_RESOURCES = [
+  {
+    id: 'res-1',
+    cat: 'English | Basic–Intermediate',
+    title: 'BBC Learning English',
+    desc: 'Materi grammar, kosakata, dan listening bertahap dari dasar hingga menengah dengan audio jelas.',
+    url: 'https://www.bbc.co.uk/learningenglish'
+  },
+  {
+    id: 'res-2',
+    cat: 'English | Grammar & Skills',
+    title: 'British Council LearnEnglish',
+    desc: 'Latihan terstruktur Listening, Reading, dan Grammar resmi sesuai level CEFR (A1–C1).',
+    url: 'https://learnenglish.britishcouncil.org/'
+  },
+  {
+    id: 'res-3',
+    cat: 'English | Writing Feedback',
+    title: 'Cambridge Write & Improve',
+    desc: 'Latihan menulis esai dengan koreksi otomatis berbasis standar CEFR hingga C2.',
+    url: 'https://writeandimprove.com/'
+  },
+  {
+    id: 'res-4',
+    cat: 'English | Reading C1–C2',
+    title: 'The Economist',
+    desc: 'Bacaan esai analitis berstandar C1–C2 untuk memperkaya diksi formal dan argumen.',
+    url: 'https://www.economist.com/'
+  },
+  {
+    id: 'res-5',
+    cat: 'English | Tes & Speaking',
+    title: 'IELTS Liz',
+    desc: 'Panduan lengkap strategi Speaking, Writing, Reading, dan Listening untuk skor tinggi.',
+    url: 'https://ieltsliz.com/'
+  },
+  {
+    id: 'res-6',
+    cat: 'Cloud | Roadmap Utama',
+    title: 'roadmap.sh/devops',
+    desc: 'Peta jalan standar industri untuk DevOps dan Cloud Operations dari dasar hingga produksi.',
+    url: 'https://roadmap.sh/devops'
+  },
+  {
+    id: 'res-7',
+    cat: 'Cloud | Linux Basic',
+    title: 'Linux Journey',
+    desc: 'Belajar dasar terminal Linux, permissions, networking, dan proses secara interaktif dan gratis.',
+    url: 'https://linuxjourney.com/'
+  },
+  {
+    id: 'res-8',
+    cat: 'Cloud | Provider Resmi',
+    title: 'AWS Skill Builder',
+    desc: 'Pelatihan resmi langsung dari AWS untuk Cloud Operations, IAM, VPC, dan persiapan sertifikasi.',
+    url: 'https://skillbuilder.aws/'
+  },
+  {
+    id: 'res-9',
+    cat: 'Cloud | IaC & Secret',
+    title: 'HashiCorp Developer (Terraform & Vault)',
+    desc: 'Tutorial resmi Infrastructure as Code (Terraform) dan manajemen secret (Vault).',
+    url: 'https://developer.hashicorp.com/tutorials'
+  },
+  {
+    id: 'res-10',
+    cat: 'Cloud | Kubernetes Lab',
+    title: 'KillerCoda (Interactive K8s Labs)',
+    desc: 'Lab praktik Kubernetes & Linux langsung di browser tanpa perlu install cluster berat.',
+    url: 'https://killercoda.com/'
+  },
+  {
+    id: 'res-11',
+    cat: 'Cyber Security | Praktik',
+    title: 'TryHackMe',
+    desc: 'Lab praktik Linux Hardening, Networking, dan Cloud Security step-by-step.',
+    url: 'https://tryhackme.com/'
+  }
+];
