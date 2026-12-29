@@ -21,6 +21,17 @@ const ACTIVE_MONTH_KEY = 'mimpi_react_active_month_v1';
 const NOTES_KEY = 'mimpi_react_notes_v1';
 const TOOLS_KEY = 'mimpi_react_tools_v1';
 const ACTIVE_WEEK_KEY = 'mimpi_react_active_week_v1';
+const IBADAH_KEY = 'mimpi_react_ibadah_v1';
+
+const IBADAH_ITEMS = [
+  { id: 'ib-subuh', cat: 'Sholat Wajib', title: 'Sholat Subuh', note: 'Tepat waktu di awal waktu' },
+  { id: 'ib-dzuhur', cat: 'Sholat Wajib', title: 'Sholat Dzuhur', note: 'Jeda sejenak dari aktivitas' },
+  { id: 'ib-ashar', cat: 'Sholat Wajib', title: 'Sholat Ashar', note: 'Jaga konsistensi sore hari' },
+  { id: 'ib-maghrib', cat: 'Sholat Wajib', title: 'Sholat Maghrib', note: 'Tepat waktu saat petang' },
+  { id: 'ib-isya', cat: 'Sholat Wajib', title: 'Sholat Isya', note: 'Penutup hari sebelum istirahat' },
+  { id: 'ib-ngaji', cat: 'Al-Qur’an', title: 'Ngaji / Tilawah Harian', note: 'Minimal 1 halaman atau 10 menit hari ini' },
+  { id: 'ib-doa', cat: 'Doa & Dzikir', title: 'Doa untuk Kedua Orang Tua', note: 'Dzikir singkat & doakan kesehatan orang tua' }
+];
 
 function getPhasesForMonth(monthNum) {
   if (monthNum <= 2) {
@@ -71,6 +82,7 @@ export default function App() {
   const [projFilter, setProjFilter] = useState('Semua');
   const [monthDone, setMonthDone] = useState(() => loadJSON(YEAR_KEY, {}));
   const [toolsDone, setToolsDone] = useState(() => loadJSON(TOOLS_KEY, {}));
+  const [ibadahDone, setIbadahDone] = useState(() => loadJSON(IBADAH_KEY, {}));
   const [activeMonth, setActiveMonth] = useState(() => {
     const saved = Number(localStorage.getItem(ACTIVE_MONTH_KEY));
     return saved >= 1 && saved <= 12 ? saved : 1;
@@ -165,6 +177,10 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem(TOOLS_KEY, JSON.stringify(toolsDone));
   }, [toolsDone]);
+
+  useEffect(() => {
+    localStorage.setItem(IBADAH_KEY, JSON.stringify(ibadahDone));
+  }, [ibadahDone]);
 
   const advanceToNextMonth = () => {
     setMonthDone((prev) => ({ ...prev, [activeMonth]: true }));
@@ -342,6 +358,13 @@ export default function App() {
             </button>
             <button
               type="button"
+              className={`nav-btn ${view === 'ibadah' ? 'active' : ''}`}
+              onClick={() => setView('ibadah')}
+            >
+              Ibadah
+            </button>
+            <button
+              type="button"
               className={`nav-btn ${view === 'schedule' ? 'active' : ''}`}
               onClick={() => setView('schedule')}
             >
@@ -390,6 +413,7 @@ export default function App() {
               { id: 'year', label: 'Peta 12 Bulan' },
               { id: 'tools', label: 'Tools Wajib' },
               { id: 'vision', label: 'Visi Masa Depan' },
+              { id: 'ibadah', label: 'Ibadah' },
               { id: 'schedule', label: 'Jadwal & Alasan' }
             ].map((item) => (
               <button
@@ -923,6 +947,65 @@ export default function App() {
                 </div>
               </article>
             </section>
+          </>
+        ) : view === 'ibadah' ? (
+          <>
+            <section className="hero">
+              <div className="hero-copy">
+                <p className="eyebrow">PONDASI SPIRITUAL | SHOLAT &amp; NGAJI</p>
+                <h1 className="hero-title">Jaga hubungan dengan Allah, maka urusan dunia dimudahkan.</h1>
+                <p className="hero-sub">
+                  Terpisah dari jadwal belajar agar hatimu tetap tenang, sholat 5 waktu terjaga, dan ngaji tidak terlewat setiap hari.
+                </p>
+              </div>
+              <div className="progress-box">
+                <div className="progress-head">
+                  <span>Ibadah Hari Ini</span>
+                  <span className="progress-pct mono">
+                    {IBADAH_ITEMS.filter((i) => ibadahDone[i.id]).length}/{IBADAH_ITEMS.length}
+                  </span>
+                </div>
+                <div className="track">
+                  <div
+                    className="fill"
+                    style={{
+                      width: `${Math.round(
+                        (IBADAH_ITEMS.filter((i) => ibadahDone[i.id]).length / IBADAH_ITEMS.length) * 100
+                      )}%`
+                    }}
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section className="cert-grid" aria-label="Checklist Ibadah Harian">
+              {IBADAH_ITEMS.map((item) => (
+                <article key={item.id} className="cert-card">
+                  <div className="cert-top">
+                    <span className="cert-cat">{item.cat}</span>
+                    <span className="cert-deadline mono">{ibadahDone[item.id] ? 'Selesai' : 'Wajib'}</span>
+                  </div>
+                  <h2 className="cert-title">{item.title}</h2>
+                  <p className="proj-desc">{item.note}</p>
+                  <label className="cert-check">
+                    <input
+                      type="checkbox"
+                      checked={Boolean(ibadahDone[item.id])}
+                      onChange={() =>
+                        setIbadahDone((prev) => ({ ...prev, [item.id]: !prev[item.id] }))
+                      }
+                    />
+                    <span>{ibadahDone[item.id] ? 'Alhamdulillah, sudah dikerjakan' : 'Tandai sudah dikerjakan'}</span>
+                  </label>
+                </article>
+              ))}
+            </section>
+
+            <div className="reset-row">
+              <button type="button" className="btn-ghost" onClick={() => setIbadahDone({})}>
+                Reset Ibadah Hari Ini
+              </button>
+            </div>
           </>
         ) : view === 'schedule' ? (
           <>
