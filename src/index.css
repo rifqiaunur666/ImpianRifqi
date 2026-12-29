@@ -820,7 +820,7 @@ body {
 }
 
 @media (max-width: 900px) {
-  .nav-segmented {
+  .topbar .nav-segmented {
     display: none !important;
   }
 
