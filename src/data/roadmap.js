@@ -514,49 +514,49 @@ export const MUST_MASTER_TOOLS = [
 export const LEARNING_RESOURCES = [
   {
     id: 'res-1',
-    cat: 'English | Basic–Intermediate (Gratis)',
+    cat: 'English | Grammar, Listening & Vocab (Basic)',
     title: 'BBC Learning English',
     desc: 'Materi grammar, kosakata, dan listening bertahap dari dasar hingga menengah dengan audio jelas.',
     url: 'https://www.bbc.co.uk/learningenglish'
   },
   {
     id: 'res-2',
-    cat: 'English | YouTube (Basic–C1)',
+    cat: 'English | Pronunciation & Grammar (Intermediate)',
     title: 'English with Lucy (YouTube)',
     desc: 'Belajar pronunciation British, grammar, dan kosakata natural dari dasar hingga tingkat lanjut.',
     url: 'https://www.youtube.com/@EnglishwithLucy'
   },
   {
     id: 'res-2b',
-    cat: 'English | YouTube Basic (Gratis)',
+    cat: 'English | Grammar & Speaking (Basic)',
     title: 'Volka English (YouTube)',
     desc: 'Belajar Bahasa Inggris dari nol dengan penjelasan ringan, grammar dasar, dan latihan speaking.',
     url: 'https://www.youtube.com/@VolkaEnglish'
   },
   {
     id: 'res-3',
-    cat: 'English | YouTube Speaking',
+    cat: 'English | Speaking & Listening (Intermediate)',
     title: 'Speak English With Vanessa (YouTube)',
     desc: 'Latihan speaking dan listening harian dengan gaya percakapan santai dan mudah diikuti.',
     url: 'https://www.youtube.com/@SpeakEnglishWithVanessa'
   },
   {
     id: 'res-4',
-    cat: 'English | Academic Writing (Gratis)',
+    cat: 'English | Writing & Grammar (Intermediate)',
     title: 'Purdue OWL (Online Writing Lab)',
     desc: 'Panduan resmi terbaik untuk menulis esai akademik, grammar, dan struktur paragraf C1–C2.',
     url: 'https://owl.purdue.edu/owl/purdue_owl.html'
   },
   {
     id: 'res-5',
-    cat: 'English | Reading C1–C2 (Gratis)',
+    cat: 'English | Reading & Vocabulary (C1–C2)',
     title: 'Aeon Essays',
     desc: 'Esai analitis gratis berstandar C1–C2 untuk memperkaya diksi formal dan pemahaman bacaan.',
     url: 'https://aeon.co/essays'
   },
   {
     id: 'res-6',
-    cat: 'English | YouTube IELTS C1–C2',
+    cat: 'English | Speaking, Writing, Reading, Listening (C1–C2)',
     title: 'IELTS Advantage (YouTube)',
     desc: 'Panduan lengkap gratis strategi IELTS Speaking, Writing, Reading, dan Listening untuk skor 8.0+.',
     url: 'https://www.youtube.com/@Ieltsadvantage'
