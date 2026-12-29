@@ -647,50 +647,50 @@ export const LEARNING_RESOURCES = [
   },
   {
     id: 'res-19',
-    cat: 'Semester 2 | Pemrograman 2 - C (Gratis)',
+    cat: 'Semester 2 | Pemrograman 2 - C (YouTube)',
     level: 'Basic',
-    title: 'Programiz C & Beej’s Guide to C',
-    desc: 'Belajar Bahasa C (pointer, struct, file I/O, memory) lengkap dengan contoh kode dan latihan.',
-    url: 'https://www.programiz.com/c-programming'
+    title: 'freeCodeCamp: C Programming Full Course (YouTube)',
+    desc: 'Kursus lengkap Bahasa C dari nol (variabel, pointer, struct, file) dalam satu video terstruktur.',
+    url: 'https://www.youtube.com/watch?v=KJgsSFOSQv0'
   },
   {
     id: 'res-20',
-    cat: 'Semester 2 | Sistem Digital 2 (Gratis)',
+    cat: 'Semester 2 | Sistem Digital 2 (YouTube)',
     level: 'Basic',
-    title: 'Neso Academy & CircuitVerse',
-    desc: 'Penjelasan flip-flop, counter, register, dan simulator rangkaian logika digital gratis di browser.',
-    url: 'https://circuitverse.org/'
+    title: 'Neso Academy: Digital Electronics (YouTube)',
+    desc: 'Playlist lengkap flip-flop, counter, register, multiplexer, dan rangkaian sekuensial.',
+    url: 'https://www.youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eAOm'
   },
   {
     id: 'res-21',
-    cat: 'Semester 2 | Komunikasi Data (Gratis)',
+    cat: 'Semester 2 | Komunikasi Data (YouTube)',
     level: 'Basic',
-    title: 'Neso Academy: Computer Networks',
+    title: 'Neso Academy: Computer Networks (YouTube)',
     desc: 'Video kuliah lengkap OSI Layer, modulasi, error detection, dan protokol komunikasi data.',
     url: 'https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx'
   },
   {
     id: 'res-22',
-    cat: 'Semester 2 | Arsitektur Jaringan (Gratis)',
+    cat: 'Semester 2 | Arsitektur Jaringan (YouTube)',
     level: 'Basic',
-    title: 'Cisco Networking Academy (Skills for All)',
-    desc: 'Kursus jaringan & internet gratis resmi dari Cisco (IP addressing, routing, switching).',
-    url: 'https://skillsforall.com/'
+    title: 'Jeremy’s IT Lab: CCNA Networking (YouTube)',
+    desc: 'Playlist gratis terbaik untuk arsitektur jaringan, subnetting, routing, dan switching.',
+    url: 'https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ'
   },
   {
     id: 'res-23',
-    cat: 'Semester 2 | Arsitektur Komputer (Gratis)',
+    cat: 'Semester 2 | Arsitektur Komputer (YouTube)',
     level: 'Basic',
-    title: 'Nand2Tetris (Arsitektur Komputer)',
-    desc: 'Memahami cara kerja CPU, ALU, memori, dan arsitektur komputer dari gerbang logika dasar.',
-    url: 'https://www.nand2tetris.org/'
+    title: 'Ben Eater & CrashCourse CS (YouTube)',
+    desc: 'Memahami cara kerja CPU, ALU, RAM, dan bus komputer secara visual dari nol.',
+    url: 'https://www.youtube.com/@BenEater'
   },
   {
     id: 'res-24',
-    cat: 'Semester 2 | Matematika 2 (Gratis)',
+    cat: 'Semester 2 | Matematika 2 (YouTube)',
     level: 'Basic',
-    title: 'Khan Academy & 3Blue1Brown',
-    desc: 'Visualisasi intuitif & latihan soal Kalkulus / Aljabar Linear untuk Matematika 2.',
-    url: 'https://www.khanacademy.org/math'
+    title: '3Blue1Brown: Calculus & Linear Algebra (YouTube)',
+    desc: 'Visualisasi intuitif Kalkulus dan Aljabar Linear agar paham konsepnya, bukan sekadar hafal rumus.',
+    url: 'https://www.youtube.com/@3blue1brown'
   }
 ];
