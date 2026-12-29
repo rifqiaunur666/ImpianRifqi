@@ -83,6 +83,7 @@ export default function App() {
   const [projDone, setProjDone] = useState(() => loadJSON(PROJ_KEY, {}));
   const [projFilter, setProjFilter] = useState('Semua');
   const [resFilter, setResFilter] = useState('Semua');
+  const [toolsFilter, setToolsFilter] = useState('Semua');
   const [monthDone, setMonthDone] = useState(() => loadJSON(YEAR_KEY, {}));
   const [toolsDone, setToolsDone] = useState(() => loadJSON(TOOLS_KEY, {}));
   const [ibadahDone, setIbadahDone] = useState(() => loadJSON(IBADAH_KEY, {}));
@@ -780,77 +781,102 @@ export default function App() {
               </div>
             </section>
 
-            <h2 className="cert-form-title">Cloud Operations (Tools Wajib Industri)</h2>
-            <section className="cert-grid" aria-label="Daftar Tools Cloud Operations">
-              {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Cloud')).map((t) => (
-                <article key={t.id} className="cert-card">
-                  <div className="cert-top">
-                    <span className="cert-cat">{t.cat.replace('Cloud | ', '')}</span>
-                    <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
-                  </div>
-                  <h3 className="cert-title">{t.name}</h3>
-                  <p className="proj-desc">{t.why}</p>
-                  <label className="cert-check">
-                    <input
-                      type="checkbox"
-                      checked={Boolean(toolsDone[t.id])}
-                      onChange={() =>
-                        setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
-                      }
-                    />
-                    <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
-                  </label>
-                </article>
+            <div className="filter-row" role="group" aria-label="Filter Tools Wajib">
+              {['Semua', 'Cloud Operations', 'Cyber Security', 'Bahasa Inggris'].map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  className={`filter-btn ${toolsFilter === cat ? 'active' : ''}`}
+                  onClick={() => setToolsFilter(cat)}
+                >
+                  {cat}
+                </button>
               ))}
-            </section>
+            </div>
 
-            <h2 className="cert-form-title">Cyber Security (Keamanan Cloud)</h2>
-            <section className="cert-grid" aria-label="Daftar Tools Cyber Security">
-              {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Security')).map((t) => (
-                <article key={t.id} className="cert-card">
-                  <div className="cert-top">
-                    <span className="cert-cat">{t.cat.replace('Security | ', '').replace('Security • ', '')}</span>
-                    <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
-                  </div>
-                  <h3 className="cert-title">{t.name}</h3>
-                  <p className="proj-desc">{t.why}</p>
-                  <label className="cert-check">
-                    <input
-                      type="checkbox"
-                      checked={Boolean(toolsDone[t.id])}
-                      onChange={() =>
-                        setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
-                      }
-                    />
-                    <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
-                  </label>
-                </article>
-              ))}
-            </section>
+            {(toolsFilter === 'Semua' || toolsFilter === 'Cloud Operations') && (
+              <>
+                <h2 className="cert-form-title">Cloud Operations (Tools Wajib Industri)</h2>
+                <section className="cert-grid" aria-label="Daftar Tools Cloud Operations">
+                  {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Cloud')).map((t) => (
+                    <article key={t.id} className="cert-card">
+                      <div className="cert-top">
+                        <span className="cert-cat">{t.cat.replace('Cloud | ', '')}</span>
+                        <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
+                      </div>
+                      <h3 className="cert-title">{t.name}</h3>
+                      <p className="proj-desc">{t.why}</p>
+                      <label className="cert-check">
+                        <input
+                          type="checkbox"
+                          checked={Boolean(toolsDone[t.id])}
+                          onChange={() =>
+                            setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
+                          }
+                        />
+                        <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
+                      </label>
+                    </article>
+                  ))}
+                </section>
+              </>
+            )}
 
-            <h2 className="cert-form-title">Bahasa Inggris (Checklist Umum A1–C2)</h2>
-            <section className="cert-grid" aria-label="Checklist Bahasa Inggris">
-              {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('English')).map((t) => (
-                <article key={t.id} className="cert-card">
-                  <div className="cert-top">
-                    <span className="cert-cat">{t.cat.replace('English | ', '')}</span>
-                    <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
-                  </div>
-                  <h3 className="cert-title">{t.name}</h3>
-                  <p className="proj-desc">{t.why}</p>
-                  <label className="cert-check">
-                    <input
-                      type="checkbox"
-                      checked={Boolean(toolsDone[t.id])}
-                      onChange={() =>
-                        setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
-                      }
-                    />
-                    <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
-                  </label>
-                </article>
-              ))}
-            </section>
+            {(toolsFilter === 'Semua' || toolsFilter === 'Cyber Security') && (
+              <>
+                <h2 className="cert-form-title">Cyber Security (Keamanan Cloud)</h2>
+                <section className="cert-grid" aria-label="Daftar Tools Cyber Security">
+                  {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('Security')).map((t) => (
+                    <article key={t.id} className="cert-card">
+                      <div className="cert-top">
+                        <span className="cert-cat">{t.cat.replace('Security | ', '').replace('Security • ', '')}</span>
+                        <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
+                      </div>
+                      <h3 className="cert-title">{t.name}</h3>
+                      <p className="proj-desc">{t.why}</p>
+                      <label className="cert-check">
+                        <input
+                          type="checkbox"
+                          checked={Boolean(toolsDone[t.id])}
+                          onChange={() =>
+                            setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
+                          }
+                        />
+                        <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
+                      </label>
+                    </article>
+                  ))}
+                </section>
+              </>
+            )}
+
+            {(toolsFilter === 'Semua' || toolsFilter === 'Bahasa Inggris') && (
+              <>
+                <h2 className="cert-form-title">Bahasa Inggris (Checklist Umum A1–C2)</h2>
+                <section className="cert-grid" aria-label="Checklist Bahasa Inggris">
+                  {MUST_MASTER_TOOLS.filter((t) => t.cat.startsWith('English')).map((t) => (
+                    <article key={t.id} className="cert-card">
+                      <div className="cert-top">
+                        <span className="cert-cat">{t.cat.replace('English | ', '')}</span>
+                        <span className="cert-deadline mono">{toolsDone[t.id] ? 'Dikuasai' : 'Target'}</span>
+                      </div>
+                      <h3 className="cert-title">{t.name}</h3>
+                      <p className="proj-desc">{t.why}</p>
+                      <label className="cert-check">
+                        <input
+                          type="checkbox"
+                          checked={Boolean(toolsDone[t.id])}
+                          onChange={() =>
+                            setToolsDone((prev) => ({ ...prev, [t.id]: !prev[t.id] }))
+                          }
+                        />
+                        <span>{toolsDone[t.id] ? 'Sudah dikuasai' : 'Tandai jika sudah paham'}</span>
+                      </label>
+                    </article>
+                  ))}
+                </section>
+              </>
+            )}
           </>
         ) : view === 'notes' ? (
           <>
