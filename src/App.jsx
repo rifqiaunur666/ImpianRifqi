@@ -963,6 +963,9 @@ export default function App() {
                     <span className="cert-cat">
                       {res.cat.replace('English | ', '').replace('Cloud | ', '').replace('Cyber Security | ', 'Security | ')}
                     </span>
+                    <span className="cert-deadline mono">
+                      {res.cat.includes('(Gratis)') || res.cat.includes('YouTube') ? 'Gratis / Open' : 'Freemium'}
+                    </span>
                   </div>
                   <h2 className="cert-title">{res.title}</h2>
                   <p className="proj-desc">{res.desc}</p>
