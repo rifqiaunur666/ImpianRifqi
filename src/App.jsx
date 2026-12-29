@@ -938,13 +938,36 @@ export default function App() {
               </div>
             </section>
 
-            <section className="cert-grid" aria-label="Daftar Sumber Belajar">
-              {LEARNING_RESOURCES.map((res) => (
+            <h2 className="cert-form-title">Bahasa Inggris (Basic → C2)</h2>
+            <section className="cert-grid" aria-label="Sumber Belajar Bahasa Inggris">
+              {LEARNING_RESOURCES.filter((r) => r.cat.startsWith('English')).map((res) => (
                 <article key={res.id} className="cert-card">
                   <div className="cert-top">
-                    <span className="cert-cat">{res.cat}</span>
+                    <span className="cert-cat">{res.cat.replace('English | ', '')}</span>
                   </div>
-                  <h2 className="cert-title">{res.title}</h2>
+                  <h3 className="cert-title">{res.title}</h3>
+                  <p className="proj-desc">{res.desc}</p>
+                  <a
+                    href={res.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-ghost"
+                    style={{ textAlign: 'center', textDecoration: 'none', marginTop: 'auto' }}
+                  >
+                    Buka Platform ↗
+                  </a>
+                </article>
+              ))}
+            </section>
+
+            <h2 className="cert-form-title">Cloud Operations &amp; Cyber Security (Basic → Advance)</h2>
+            <section className="cert-grid" aria-label="Sumber Belajar Cloud Operations">
+              {LEARNING_RESOURCES.filter((r) => !r.cat.startsWith('English')).map((res) => (
+                <article key={res.id} className="cert-card">
+                  <div className="cert-top">
+                    <span className="cert-cat">{res.cat.replace('Cloud | ', '').replace('Cyber Security | ', 'Security | ')}</span>
+                  </div>
+                  <h3 className="cert-title">{res.title}</h3>
                   <p className="proj-desc">{res.desc}</p>
                   <a
                     href={res.url}
