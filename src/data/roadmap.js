@@ -527,6 +527,13 @@ export const LEARNING_RESOURCES = [
     url: 'https://www.youtube.com/@EnglishwithLucy'
   },
   {
+    id: 'res-2b',
+    cat: 'English | YouTube Basic (Gratis)',
+    title: 'Volka English (YouTube)',
+    desc: 'Belajar Bahasa Inggris dari nol dengan penjelasan ringan, grammar dasar, dan latihan speaking.',
+    url: 'https://www.youtube.com/@VolkaEnglish'
+  },
+  {
     id: 'res-3',
     cat: 'English | YouTube Speaking',
     title: 'Speak English With Vanessa (YouTube)',
