@@ -503,6 +503,8 @@ export const MUST_MASTER_TOOLS = [
   { id: 'tl-22', cat: 'Security | Container', name: 'Trivy / Snyk (Vulnerability Scan)', why: 'Memindai celah keamanan pada Docker image dan dependensi sebelum deploy.' },
   { id: 'tl-23', cat: 'Security | Server', name: 'Linux Hardening (UFW, Fail2Ban, SSH Key)', why: 'Mengamankan server dari brute-force dan akses port yang tidak perlu.' },
   { id: 'tl-24', cat: 'Security | Enkripsi', name: 'TLS / SSL & Cert-Manager', why: 'Mengamankan lalu lintas data dengan sertifikat HTTPS otomatis.' },
+  { id: 'tl-25', cat: 'Security | Network Audit', name: 'Nmap & Wireshark / tcpdump', why: 'Memindai port terbuka, mengaudit jaringan, dan menganalisis paket traffic server.' },
+  { id: 'tl-26', cat: 'Security | System Audit', name: 'Lynis / OpenSSL', why: 'Audit keamanan sistem Linux dan verifikasi sertifikat enkripsi.' },
   { id: 'tl-15', cat: 'English | Fondasi', name: 'Grammar & Complex Clauses (A1–C2)', why: 'Struktur kalimat akurat untuk komunikasi formal & akademik.' },
   { id: 'tl-16', cat: 'English | Input', name: 'Reading Dokumentasi & Jurnal (C1–C2)', why: 'Membaca paper, RFC, dan dokumentasi teknis tanpa terjemahan.' },
   { id: 'tl-17', cat: 'English | Input', name: 'Listening Native Speed Tanpa Subtitle', why: 'Memahami diskusi tim global, meeting, dan kuliah internasional.' },
