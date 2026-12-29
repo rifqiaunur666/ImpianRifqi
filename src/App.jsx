@@ -1121,6 +1121,22 @@ export default function App() {
               </div>
             </section>
 
+            <div className="schedule-row" style={{ justifyContent: 'space-between', gap: 12 }}>
+              <div>
+                <div className="schedule-title">
+                  {certs.filter((c) => c.done).length >= certGoal
+                    ? `Target minimal ${certGoal} sertifikasi bulan ini tercapai.`
+                    : `Reminder: Kurang ${certGoal - certs.filter((c) => c.done).length} sertifikasi lagi untuk memenuhi target minimal (${certGoal}/bulan).`}
+                </div>
+                <div className="schedule-note">
+                  Jangan berhenti di tengah jalan — selesaikan minimal target bulanan agar CV terus naik.
+                </div>
+              </div>
+              <span className="cert-deadline mono">
+                {certs.filter((c) => c.done).length >= certGoal ? 'Aman' : 'Perlu Eksekusi'}
+              </span>
+            </div>
+
             <section className="cert-grid" aria-label="Target Sertifikasi">
               {certs.map((c) => (
                 <article key={c.id} className="cert-card">
