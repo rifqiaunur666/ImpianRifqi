@@ -82,6 +82,7 @@ export default function App() {
   const [newCert, setNewCert] = useState({ title: '', category: 'Cloud Ops', deadline: '' });
   const [projDone, setProjDone] = useState(() => loadJSON(PROJ_KEY, {}));
   const [projFilter, setProjFilter] = useState('Semua');
+  const [resFilter, setResFilter] = useState('Semua');
   const [monthDone, setMonthDone] = useState(() => loadJSON(YEAR_KEY, {}));
   const [toolsDone, setToolsDone] = useState(() => loadJSON(TOOLS_KEY, {}));
   const [ibadahDone, setIbadahDone] = useState(() => loadJSON(IBADAH_KEY, {}));
@@ -938,36 +939,32 @@ export default function App() {
               </div>
             </section>
 
-            <h2 className="cert-form-title">Bahasa Inggris (Basic → C2)</h2>
-            <section className="cert-grid" aria-label="Sumber Belajar Bahasa Inggris">
-              {LEARNING_RESOURCES.filter((r) => r.cat.startsWith('English')).map((res) => (
-                <article key={res.id} className="cert-card">
-                  <div className="cert-top">
-                    <span className="cert-cat">{res.cat.replace('English | ', '')}</span>
-                  </div>
-                  <h3 className="cert-title">{res.title}</h3>
-                  <p className="proj-desc">{res.desc}</p>
-                  <a
-                    href={res.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-ghost"
-                    style={{ textAlign: 'center', textDecoration: 'none', marginTop: 'auto' }}
-                  >
-                    Buka Platform ↗
-                  </a>
-                </article>
+            <div className="filter-row" role="group" aria-label="Filter Sumber Belajar">
+              {['Semua', 'Bahasa Inggris', 'Cloud & Security'].map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  className={`filter-btn ${resFilter === cat ? 'active' : ''}`}
+                  onClick={() => setResFilter(cat)}
+                >
+                  {cat}
+                </button>
               ))}
-            </section>
+            </div>
 
-            <h2 className="cert-form-title">Cloud Operations &amp; Cyber Security (Basic → Advance)</h2>
-            <section className="cert-grid" aria-label="Sumber Belajar Cloud Operations">
-              {LEARNING_RESOURCES.filter((r) => !r.cat.startsWith('English')).map((res) => (
+            <section className="cert-grid" aria-label="Daftar Sumber Belajar">
+              {LEARNING_RESOURCES.filter((r) => {
+                if (resFilter === 'Bahasa Inggris') return r.cat.startsWith('English');
+                if (resFilter === 'Cloud & Security') return !r.cat.startsWith('English');
+                return true;
+              }).map((res) => (
                 <article key={res.id} className="cert-card">
                   <div className="cert-top">
-                    <span className="cert-cat">{res.cat.replace('Cloud | ', '').replace('Cyber Security | ', 'Security | ')}</span>
+                    <span className="cert-cat">
+                      {res.cat.replace('English | ', '').replace('Cloud | ', '').replace('Cyber Security | ', 'Security | ')}
+                    </span>
                   </div>
-                  <h3 className="cert-title">{res.title}</h3>
+                  <h2 className="cert-title">{res.title}</h2>
                   <p className="proj-desc">{res.desc}</p>
                   <a
                     href={res.url}
