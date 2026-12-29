@@ -535,10 +535,10 @@ export const LEARNING_RESOURCES = [
   },
   {
     id: 'res-4',
-    cat: 'English | Writing Feedback (Gratis)',
-    title: 'Cambridge Write & Improve',
-    desc: 'Latihan menulis esai dengan koreksi otomatis gratis berbasis standar CEFR hingga C2.',
-    url: 'https://writeandimprove.com/'
+    cat: 'English | Academic Writing (Gratis)',
+    title: 'Purdue OWL (Online Writing Lab)',
+    desc: 'Panduan resmi terbaik untuk menulis esai akademik, grammar, dan struktur paragraf C1–C2.',
+    url: 'https://owl.purdue.edu/owl/purdue_owl.html'
   },
   {
     id: 'res-5',
