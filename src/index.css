@@ -877,3 +877,42 @@ body {
     min-width: 0;
   }
 }
+
+/* Dribbble-Grade Craft & Typography Polish */
+.hero-title {
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.hero-sub {
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+.pillar-col {
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.pillar-title {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+
+.task-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.task-item:hover {
+  background: var(--surface);
+  border-color: var(--line-strong);
+}
+
+.schedule-row {
+  border-radius: 12px;
+  padding: 16px 20px;
+}
