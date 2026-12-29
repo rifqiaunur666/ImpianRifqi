@@ -13,35 +13,35 @@ export const ENGLISH_PHASES = {
     label: 'Fase 1: Basic (A1–A2)',
     days: {
       senin: {
-        focus: 'Kosakata Dasar & Tenses Harian',
+        focus: 'A1–A2: IPA Phonetics, To Be & Simple Present',
         tasks: [
-          { id: 'eng-b-sen-1', text: 'Hafal & buat 5 kalimat pakai Simple Present Tense', meta: '20 menit' },
-          { id: 'eng-b-sen-2', text: 'Baca 1 teks pendek level A2 & catat 5 kata baru', meta: '20 menit' },
-          { id: 'eng-b-sen-spk', text: 'Speaking: Ceritakan rutinitas pagimu hari ini secara lisan (2 menit)', meta: '10 menit' }
+          { id: 'eng-b-sen-1', text: 'Latih IPA Phonetics, Personal Pronouns, & Simple Present Tense', meta: '20 menit' },
+          { id: 'eng-b-sen-2', text: 'Buat 5 kalimat pakai Articles (A/An/The) & Prepositions (In/On/At)', meta: '20 menit' },
+          { id: 'eng-b-sen-spk', text: 'Speaking: Perkenalkan diri & ceritakan rutinitas harian pakai Simple Present', meta: '10 menit' }
         ]
       },
       selasa: {
-        focus: 'Listening Perlahan & Pronunciation',
+        focus: 'A1–A2: Wh-Questions, Adverbs of Frequency & Past Simple',
         tasks: [
-          { id: 'eng-b-sel-1', text: 'Dengar audio Inggris lambat dengan subtitle Inggris', meta: '20 menit' },
-          { id: 'eng-b-sel-2', text: 'Ucapkan ulang 10 kalimat dasar dengan jelas', meta: '15 menit' },
-          { id: 'eng-b-sel-spk', text: 'Speaking: Jelaskan benda favoritmu di kamar & fungsinya (2 menit)', meta: '10 menit' }
+          { id: 'eng-b-sel-1', text: 'Latihan Wh-Questions (Who/What) & Adverbs of Frequency (Always/Never)', meta: '20 menit' },
+          { id: 'eng-b-sel-2', text: 'Hafal 10 Irregular Verbs & buat 5 kalimat Past Simple', meta: '20 menit' },
+          { id: 'eng-b-sel-spk', text: 'Speaking: Ceritakan 1 kejadian kemarin pakai Past Simple (2 menit)', meta: '10 menit' }
         ]
       },
       rabu: {
-        focus: 'Kalimat Sederhana (Writing)',
+        focus: 'A2: Present Continuous, Countable/Uncountable & Quantifiers',
         tasks: [
-          { id: 'eng-b-rab-1', text: 'Tulis 1 paragraf (60 kata) tentang kegiatan hari ini', meta: '20 menit' },
-          { id: 'eng-b-rab-2', text: 'Cek penggunaan to be, a/an/the, dan plural', meta: '15 menit' },
-          { id: 'eng-b-rab-spk', text: 'Speaking: Baca keras paragraf yang kamu tulis lalu ceritakan ulang tanpa teks', meta: '10 menit' }
+          { id: 'eng-b-rab-1', text: 'Bedakan Countable vs Uncountable Nouns + Much/Many/A lot of', meta: '20 menit' },
+          { id: 'eng-b-rab-2', text: 'Tulis 1 paragraf pakai Present Continuous & Basic Conjunctions (And/But/So)', meta: '20 menit' },
+          { id: 'eng-b-rab-spk', text: 'Speaking: Baca keras paragrafmu lalu ceritakan ulang tanpa teks', meta: '10 menit' }
         ]
       },
       kamis: {
-        focus: 'Speaking Dasar',
+        focus: 'A2: Comparatives, Superlatives & Future (Going to / Will)',
         tasks: [
-          { id: 'eng-b-kam-1', text: 'Perkenalkan diri & ceritakan hobi dalam 2 menit', meta: '15 menit' },
-          { id: 'eng-b-kam-2', text: 'Latih 10 frasa percakapan sehari-hari', meta: '15 menit' },
-          { id: 'eng-b-kam-spk', text: 'Speaking: Rekam suara tentang rencana akhir pekanmu (2 menit)', meta: '10 menit' }
+          { id: 'eng-b-kam-1', text: 'Buat 5 kalimat perbandingan (Comparatives & Superlatives)', meta: '20 menit' },
+          { id: 'eng-b-kam-2', text: 'Latihan Future with "Going to" vs "Will" & Modal Ability (Can/Could)', meta: '20 menit' },
+          { id: 'eng-b-kam-spk', text: 'Speaking: Ceritakan rencana akhir pekanmu pakai "Going to" (2 menit)', meta: '10 menit' }
         ]
       },
       jumat: {
@@ -74,26 +74,26 @@ export const ENGLISH_PHASES = {
     label: 'Fase 2: Intermediate (B1–B2)',
     days: {
       senin: {
-        focus: 'Reading Artikel & Phrasal Verbs',
+        focus: 'B1–B2: Present Perfect vs Past Simple & Passive Voice',
         tasks: [
-          { id: 'eng-i-sen-1', text: 'Baca 1 artikel teknologi/kampus & rangkum 3 poin', meta: '25 menit' },
-          { id: 'eng-i-sen-2', text: 'Pelajari 5 phrasal verbs & buat contoh kalimatnya', meta: '20 menit' },
-          { id: 'eng-i-sen-spk', text: 'Speaking: Jelaskan 3 poin artikel tadi dengan kalimatmu sendiri', meta: '10 menit' }
+          { id: 'eng-i-sen-1', text: 'Latihan Present Perfect Simple vs Past Simple & Defining Relative Clauses', meta: '25 menit' },
+          { id: 'eng-i-sen-2', text: 'Ubah 5 kalimat aktif ke Passive Voice & pelajari 5 Phrasal Verbs', meta: '20 menit' },
+          { id: 'eng-i-sen-spk', text: 'Speaking: Ceritakan pengalaman belajarmu pakai Present Perfect', meta: '10 menit' }
         ]
       },
       selasa: {
-        focus: 'Listening Tanpa Subtitle',
+        focus: 'B1–B2: Conditionals (Zero/1st/2nd/3rd) & Modals',
         tasks: [
-          { id: 'eng-i-sel-1', text: 'Dengar podcast/TED Talk 15 menit tanpa subtitle', meta: '20 menit' },
-          { id: 'eng-i-sel-2', text: 'Shadowing 10 menit mengikuti intonasi pembicara', meta: '15 menit' },
-          { id: 'eng-i-sel-spk', text: 'Speaking: Beri opini setuju/tidak setuju tentang topik podcast (2 menit)', meta: '10 menit' }
+          { id: 'eng-i-sel-1', text: 'Latihan Zero, First, Second, & Third Conditionals + Modals (Must/Should)', meta: '25 menit' },
+          { id: 'eng-i-sel-2', text: 'Dengar podcast 15 menit tanpa subtitle & catat Modals of Deduction', meta: '20 menit' },
+          { id: 'eng-i-sel-spk', text: 'Speaking: Beri opini pakai "If I were..." (Second Conditional)', meta: '10 menit' }
         ]
       },
       rabu: {
-        focus: 'Paragraph & Linking Words',
+        focus: 'B2: Reported Speech, Collocations & Complex Linkers',
         tasks: [
-          { id: 'eng-i-rab-1', text: 'Tulis opini 150 kata pakai however, although, therefore', meta: '30 menit' },
-          { id: 'eng-i-rab-2', text: 'Perbaiki struktur kalimat pasif & conditional', meta: '15 menit' },
+          { id: 'eng-i-rab-1', text: 'Tulis opini 150 kata pakai Complex Linkers (Despite, Nevertheless)', meta: '30 menit' },
+          { id: 'eng-i-rab-2', text: 'Latihan Gerunds vs Infinitives, Used to, & Reported Speech', meta: '15 menit' },
           { id: 'eng-i-rab-spk', text: 'Speaking: Presentasikan esaimu secara lisan tanpa melihat teks', meta: '10 menit' }
         ]
       },
@@ -135,27 +135,27 @@ export const ENGLISH_PHASES = {
     label: 'Fase 3: Advanced (C1–C2)',
     days: {
       senin: {
-        focus: 'Teks Akademik Kompleks',
+        focus: 'C1–C2: Inversion, Cleft Sentences & Subjunctive Mood',
         tasks: [
-          { id: 'eng-a-sen-1', text: 'Baca 1 esai The Economist / jurnal & catat 5 frasa C2', meta: '30 menit' },
-          { id: 'eng-a-sen-2', text: 'Latihan 15 soal Reading C1/C2', meta: '25 menit' },
-          { id: 'eng-a-sen-spk', text: 'Speaking: Ringkas argumen utama esai pakai 3 frasa C2 baru', meta: '10 menit' }
+          { id: 'eng-a-sen-1', text: 'Latih Inversion with Negative Adverbials & Cleft Sentences (It/What)', meta: '30 menit' },
+          { id: 'eng-a-sen-2', text: 'Baca esai Aeon & catat 5 Discourse Markers / Subtle Nuances', meta: '25 menit' },
+          { id: 'eng-a-sen-spk', text: 'Speaking: Ringkas argumen esai pakai Inversion & Subjunctive Mood', meta: '10 menit' }
         ]
       },
       selasa: {
-        focus: 'Native Speed & Nuance',
+        focus: 'C1–C2: Connected Speech, Regional Accents & Hedging',
         tasks: [
-          { id: 'eng-a-sel-1', text: 'Dengar debat/kuliah universitas tanpa subtitle', meta: '25 menit' },
-          { id: 'eng-a-sel-2', text: 'Shadowing 15 menit dengan penekanan stres kata', meta: '15 menit' },
-          { id: 'eng-a-sel-spk', text: 'Speaking: Beri sanggahan logis terhadap salah satu argumen debat', meta: '10 menit' }
+          { id: 'eng-a-sel-1', text: 'Dengar debat/kuliah tanpa subtitle (latih Regional Accents)', meta: '25 menit' },
+          { id: 'eng-a-sel-2', text: 'Shadowing 15 menit fokus Connected Speech (Elision & Assimilation)', meta: '15 menit' },
+          { id: 'eng-a-sel-spk', text: 'Speaking: Beri sanggahan diplomatis pakai Strategic Hedging', meta: '10 menit' }
         ]
       },
       rabu: {
-        focus: 'Academic Writing C2',
+        focus: 'C1–C2: Stylistic Inversion, Ellipsis & Rhetorical Devices',
         tasks: [
-          { id: 'eng-a-rab-1', text: 'Tulis esai 250 kata pakai inversion & complex clauses', meta: '35 menit' },
-          { id: 'eng-a-rab-2', text: 'Polish diksi agar ringkas dan presisi', meta: '15 menit' },
-          { id: 'eng-a-rab-spk', text: 'Speaking: Sampaikan kesimpulan esaimu dalam gaya presentasi formal', meta: '10 menit' }
+          { id: 'eng-a-rab-1', text: 'Tulis esai 250 kata pakai Ellipsis, Substitution & Rhetorical Devices', meta: '35 menit' },
+          { id: 'eng-a-rab-2', text: 'Polish Register & Tone Adaptation agar presisi secara akademik', meta: '15 menit' },
+          { id: 'eng-a-rab-spk', text: 'Speaking: Real-time Paraphrasing kesimpulan esaimu dalam 2 menit', meta: '10 menit' }
         ]
       },
       kamis: {
