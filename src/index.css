@@ -914,3 +914,15 @@ body {
   border-radius: 12px;
   padding: 16px 20px;
 }
+
+/* Touch-friendly Week & Month Stepper Buttons on Mobile */
+@media (max-width: 640px) {
+  .schedule-row .nav-segmented .nav-btn {
+    min-width: 38px;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+  }
+}
