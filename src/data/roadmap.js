@@ -514,78 +514,92 @@ export const MUST_MASTER_TOOLS = [
 export const LEARNING_RESOURCES = [
   {
     id: 'res-1',
-    cat: 'English | Basic–Intermediate',
+    cat: 'English | Basic–Intermediate (Gratis)',
     title: 'BBC Learning English',
     desc: 'Materi grammar, kosakata, dan listening bertahap dari dasar hingga menengah dengan audio jelas.',
     url: 'https://www.bbc.co.uk/learningenglish'
   },
   {
     id: 'res-2',
-    cat: 'English | Grammar & Skills',
-    title: 'British Council LearnEnglish',
-    desc: 'Latihan terstruktur Listening, Reading, dan Grammar resmi sesuai level CEFR (A1–C1).',
-    url: 'https://learnenglish.britishcouncil.org/'
+    cat: 'English | YouTube (Basic–C1)',
+    title: 'English with Lucy (YouTube)',
+    desc: 'Belajar pronunciation British, grammar, dan kosakata natural dari dasar hingga tingkat lanjut.',
+    url: 'https://www.youtube.com/@EnglishwithLucy'
   },
   {
     id: 'res-3',
-    cat: 'English | Writing Feedback',
-    title: 'Cambridge Write & Improve',
-    desc: 'Latihan menulis esai dengan koreksi otomatis berbasis standar CEFR hingga C2.',
-    url: 'https://writeandimprove.com/'
+    cat: 'English | YouTube Speaking',
+    title: 'Speak English With Vanessa (YouTube)',
+    desc: 'Latihan speaking dan listening harian dengan gaya percakapan santai dan mudah diikuti.',
+    url: 'https://www.youtube.com/@SpeakEnglishWithVanessa'
   },
   {
     id: 'res-4',
-    cat: 'English | Reading C1–C2',
-    title: 'The Economist',
-    desc: 'Bacaan esai analitis berstandar C1–C2 untuk memperkaya diksi formal dan argumen.',
-    url: 'https://www.economist.com/'
+    cat: 'English | Writing Feedback (Gratis)',
+    title: 'Cambridge Write & Improve',
+    desc: 'Latihan menulis esai dengan koreksi otomatis gratis berbasis standar CEFR hingga C2.',
+    url: 'https://writeandimprove.com/'
   },
   {
     id: 'res-5',
-    cat: 'English | Tes & Speaking',
-    title: 'IELTS Liz',
-    desc: 'Panduan lengkap strategi Speaking, Writing, Reading, dan Listening untuk skor tinggi.',
-    url: 'https://ieltsliz.com/'
+    cat: 'English | Reading C1–C2 (Gratis)',
+    title: 'Aeon Essays',
+    desc: 'Esai analitis gratis berstandar C1–C2 untuk memperkaya diksi formal dan pemahaman bacaan.',
+    url: 'https://aeon.co/essays'
   },
   {
     id: 'res-6',
-    cat: 'Cloud | Roadmap Utama',
+    cat: 'English | YouTube IELTS C1–C2',
+    title: 'IELTS Advantage (YouTube)',
+    desc: 'Panduan lengkap gratis strategi IELTS Speaking, Writing, Reading, dan Listening untuk skor 8.0+.',
+    url: 'https://www.youtube.com/@Ieltsadvantage'
+  },
+  {
+    id: 'res-7',
+    cat: 'Cloud | Roadmap Utama (Gratis)',
     title: 'roadmap.sh/devops',
     desc: 'Peta jalan standar industri untuk DevOps dan Cloud Operations dari dasar hingga produksi.',
     url: 'https://roadmap.sh/devops'
   },
   {
-    id: 'res-7',
-    cat: 'Cloud | Linux Basic',
+    id: 'res-8',
+    cat: 'Cloud | Linux Basic (Gratis)',
     title: 'Linux Journey',
     desc: 'Belajar dasar terminal Linux, permissions, networking, dan proses secara interaktif dan gratis.',
     url: 'https://linuxjourney.com/'
   },
   {
-    id: 'res-8',
-    cat: 'Cloud | Provider Resmi',
-    title: 'AWS Skill Builder',
-    desc: 'Pelatihan resmi langsung dari AWS untuk Cloud Operations, IAM, VPC, dan persiapan sertifikasi.',
-    url: 'https://skillbuilder.aws/'
-  },
-  {
     id: 'res-9',
-    cat: 'Cloud | IaC & Secret',
-    title: 'HashiCorp Developer (Terraform & Vault)',
-    desc: 'Tutorial resmi Infrastructure as Code (Terraform) dan manajemen secret (Vault).',
-    url: 'https://developer.hashicorp.com/tutorials'
+    cat: 'Cloud | YouTube (Basic–Advance)',
+    title: 'TechWorld with Nana (YouTube)',
+    desc: 'Tutorial paling jelas untuk Docker, Kubernetes, Terraform, CI/CD, dan arsitektur DevOps.',
+    url: 'https://www.youtube.com/@TechWorldwithNana'
   },
   {
     id: 'res-10',
-    cat: 'Cloud | Kubernetes Lab',
-    title: 'KillerCoda (Interactive K8s Labs)',
-    desc: 'Lab praktik Kubernetes & Linux langsung di browser tanpa perlu install cluster berat.',
-    url: 'https://killercoda.com/'
+    cat: 'Cloud | YouTube Networking & Linux',
+    title: 'NetworkChuck (YouTube)',
+    desc: 'Belajar Networking, Linux, Docker, dan Cloud dari nol dengan penyampaian yang seru.',
+    url: 'https://www.youtube.com/@NetworkChuck'
   },
   {
     id: 'res-11',
-    cat: 'Cyber Security | Praktik',
-    title: 'TryHackMe',
+    cat: 'Cloud | YouTube Full Course',
+    title: 'freeCodeCamp.org (YouTube)',
+    desc: 'Kursus full-length gratis (AWS, Linux, Docker, Kubernetes, Terraform) berdurasi berjam-jam.',
+    url: 'https://www.youtube.com/@freecodecamp'
+  },
+  {
+    id: 'res-12',
+    cat: 'Cloud | Kubernetes Lab (Gratis)',
+    title: 'KillerCoda (Interactive K8s Labs)',
+    desc: 'Lab praktik Kubernetes & Linux gratis langsung di browser tanpa perlu install cluster berat.',
+    url: 'https://killercoda.com/'
+  },
+  {
+    id: 'res-13',
+    cat: 'Cyber Security | Praktik (Gratis)',
+    title: 'TryHackMe (Free Rooms)',
     desc: 'Lab praktik Linux Hardening, Networking, dan Cloud Security step-by-step.',
     url: 'https://tryhackme.com/'
   }
