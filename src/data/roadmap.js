@@ -602,5 +602,40 @@ export const LEARNING_RESOURCES = [
     title: 'TryHackMe (Free Rooms)',
     desc: 'Lab praktik Linux Hardening, Networking, dan Cloud Security step-by-step.',
     url: 'https://tryhackme.com/'
+  },
+  {
+    id: 'res-14',
+    cat: 'English | Kamus Resmi (Gratis)',
+    title: 'Oxford Learner’s Dictionaries',
+    desc: 'Kamus resmi Oxford lengkap dengan level CEFR (A1–C2), audio British/American, dan collocation.',
+    url: 'https://www.oxfordlearnersdictionaries.com/'
+  },
+  {
+    id: 'res-15',
+    cat: 'Cloud | Dokumentasi Resmi (Gratis)',
+    title: 'Kubernetes Official Documentation',
+    desc: 'Referensi utama & tutorial resmi langsung dari CNCF untuk Pod, Deployment, Service, hingga Ingress.',
+    url: 'https://kubernetes.io/docs/tutorials/'
+  },
+  {
+    id: 'res-16',
+    cat: 'Cloud | Dokumentasi Resmi (Gratis)',
+    title: 'Docker Official Docs',
+    desc: 'Panduan resmi containerization, multi-stage Dockerfile, dan Docker Compose best practices.',
+    url: 'https://docs.docker.com/get-started/'
+  },
+  {
+    id: 'res-17',
+    cat: 'Cyber Security | Linux Wargame (Gratis)',
+    title: 'OverTheWire: Bandit',
+    desc: 'Latihan penguasaan Linux CLI & SSH lewat tantangan keamanan nyata dari level 0 hingga 34.',
+    url: 'https://overthewire.org/wargames/bandit/'
+  },
+  {
+    id: 'res-18',
+    cat: 'Cyber Security | Standar Global (Gratis)',
+    title: 'OWASP Top 10',
+    desc: 'Standar industri global untuk memahami 10 celah keamanan aplikasi web & cloud paling kritis.',
+    url: 'https://owasp.org/www-project-top-ten/'
   }
 ];
