@@ -940,7 +940,7 @@ export default function App() {
             </section>
 
             <div className="filter-row" role="group" aria-label="Filter Sumber Belajar">
-              {['Semua', 'Bahasa Inggris', 'Cloud & Security'].map((cat) => (
+              {['Semua', 'Bahasa Inggris', 'Cloud & Security', 'Semester 2'].map((cat) => (
                 <button
                   key={cat}
                   type="button"
@@ -955,7 +955,8 @@ export default function App() {
             <section className="cert-grid" aria-label="Daftar Sumber Belajar">
               {LEARNING_RESOURCES.filter((r) => {
                 if (resFilter === 'Bahasa Inggris') return r.cat.startsWith('English');
-                if (resFilter === 'Cloud & Security') return !r.cat.startsWith('English');
+                if (resFilter === 'Cloud & Security') return r.cat.startsWith('Cloud') || r.cat.startsWith('Cyber Security');
+                if (resFilter === 'Semester 2') return r.cat.startsWith('Semester 2');
                 return true;
               }).map((res) => (
                 <article key={res.id} className="cert-card">

@@ -644,5 +644,53 @@ export const LEARNING_RESOURCES = [
     title: 'OWASP Top 10',
     desc: 'Standar industri global untuk memahami 10 celah keamanan aplikasi web & cloud paling kritis.',
     url: 'https://owasp.org/www-project-top-ten/'
+  },
+  {
+    id: 'res-19',
+    cat: 'Semester 2 | Pemrograman 2 - C (Gratis)',
+    level: 'Basic',
+    title: 'Programiz C & Beej’s Guide to C',
+    desc: 'Belajar Bahasa C (pointer, struct, file I/O, memory) lengkap dengan contoh kode dan latihan.',
+    url: 'https://www.programiz.com/c-programming'
+  },
+  {
+    id: 'res-20',
+    cat: 'Semester 2 | Sistem Digital 2 (Gratis)',
+    level: 'Basic',
+    title: 'Neso Academy & CircuitVerse',
+    desc: 'Penjelasan flip-flop, counter, register, dan simulator rangkaian logika digital gratis di browser.',
+    url: 'https://circuitverse.org/'
+  },
+  {
+    id: 'res-21',
+    cat: 'Semester 2 | Komunikasi Data (Gratis)',
+    level: 'Basic',
+    title: 'Neso Academy: Computer Networks',
+    desc: 'Video kuliah lengkap OSI Layer, modulasi, error detection, dan protokol komunikasi data.',
+    url: 'https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx'
+  },
+  {
+    id: 'res-22',
+    cat: 'Semester 2 | Arsitektur Jaringan (Gratis)',
+    level: 'Basic',
+    title: 'Cisco Networking Academy (Skills for All)',
+    desc: 'Kursus jaringan & internet gratis resmi dari Cisco (IP addressing, routing, switching).',
+    url: 'https://skillsforall.com/'
+  },
+  {
+    id: 'res-23',
+    cat: 'Semester 2 | Arsitektur Komputer (Gratis)',
+    level: 'Basic',
+    title: 'Nand2Tetris (Arsitektur Komputer)',
+    desc: 'Memahami cara kerja CPU, ALU, memori, dan arsitektur komputer dari gerbang logika dasar.',
+    url: 'https://www.nand2tetris.org/'
+  },
+  {
+    id: 'res-24',
+    cat: 'Semester 2 | Matematika 2 (Gratis)',
+    level: 'Basic',
+    title: 'Khan Academy & 3Blue1Brown',
+    desc: 'Visualisasi intuitif & latihan soal Kalkulus / Aljabar Linear untuk Matematika 2.',
+    url: 'https://www.khanacademy.org/math'
   }
 ];
