@@ -534,6 +534,13 @@ export const LEARNING_RESOURCES = [
     url: 'https://www.youtube.com/@VolkaEnglish'
   },
   {
+    id: 'res-2c',
+    cat: 'English | Vocabulary, Listening & Speaking (Basic)',
+    title: 'ELF - Learning Fast (YouTube)',
+    desc: 'Latihan kosakata, pengucapan, dan percakapan dasar Bahasa Inggris yang cepat dan mudah diikuti.',
+    url: 'https://www.youtube.com/results?search_query=ELF+Learning+Fast'
+  },
+  {
     id: 'res-3',
     cat: 'English | Speaking & Listening (Intermediate)',
     title: 'Speak English With Vanessa (YouTube)',
