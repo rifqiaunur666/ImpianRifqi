@@ -562,6 +562,14 @@ export const LEARNING_RESOURCES = [
     url: 'https://aeon.co/essays'
   },
   {
+    id: 'res-5b',
+    cat: 'English | Reading & Graded Books (Basic)',
+    level: 'Basic',
+    title: 'English e-Reader',
+    desc: 'Kumpulan buku cerita bahasa Inggris gratis sesuai level CEFR (A1–C2) lengkap dengan audio.',
+    url: 'https://english-e-reader.net/'
+  },
+  {
     id: 'res-6',
     cat: 'English | Speaking, Writing, Reading, Listening (C1–C2)',
     title: 'IELTS Advantage (YouTube)',
